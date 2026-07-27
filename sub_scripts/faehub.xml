@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding="utf-8"?>
+<!--
+	Ladereihenfolge von faehub. Dieses Repository beschreibt sich damit
+	selbst - das Elternprojekt muss nicht mehr wissen, aus welchen Dateien
+	faehub besteht. Kommt eine Datei dazu, genuegt eine Zeile hier.
+
+	Einbindung im Elternprojekt:
+
+	  <sub src="%ROOT_DIR%/faehub/sub_scripts/faehub.xml" />
+
+	Die Pfade sind Browserpfade und setzen voraus, dass faehub unter
+	./faehub/ haengt - so, wie .gitmodules es festlegt. Ein Platzhalter
+	ginge hier nicht: <variable> fuegt Text ein und ist in Attributen
+	nicht verwendbar.
+
+	Die Reihenfolge ist die des gewachsenen Bestands und absichtlich
+	unveraendert uebernommen. Achtung: die README behauptet, guided_edit.js
+	muesse vor allem anderen geladen sein - tatsaechlich stand es hier
+	schon immer nach moderator.js. Wer das aufloest, sollte es einzeln
+	tun und danach messen.
+-->
+<indextree xmlns="http://www.trscript.de/tree" >
+<final name="home" value="Hauptseite" >
+
+	<program>
+	<content name="http://www.w3.org/1999/xhtml#head" >
+		<element >
+<html>
+
+    <!-- STN-Laufzeit -->
+    <script src="./faehub/ToDoPoller.js"></script>
+    <script src="./faehub/effect_parser.js"></script>
+    <script src="./faehub/kahn.js"></script>
+    <script src="./faehub/automat.js"></script>
+    <script src="./faehub/moderator.js"></script>
+    <script src="./faehub/guided_edit.js"></script>
+    <script src="./faehub/stn_e.js"></script>
+
+    <!-- RenJS-Plugins -->
+    <script src="./faehub/plugins/PointAndClick.js"></script>
+    <script src="./faehub/plugins/HeavyRainAmbient.js"></script>
+    <script src="./faehub/plugins/AttackEffect.js"></script>
+    <script src="./faehub/plugins/TextInput.js"></script>
+    <script src="./faehub/plugins/GameHud.js"></script>
+    <script src="./faehub/plugins/Inventory.js"></script>
+    <script src="./faehub/plugins/ComboCards.js"></script>
+    <script src="./faehub/plugins/AdminPanel.js"></script>
+    <script src="./faehub/plugins/Attributes.js"></script>
+
+    <!-- Strukturen -->
+    <script src="./faehub/json-edit_template.js"></script>
+    <script src="./faehub/renjs_structure.js"></script>
+
+</html>
+		</element>
+	</content>
+	</program>
+
+</final>
+</indextree>

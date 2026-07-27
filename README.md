@@ -20,8 +20,16 @@ STN ist die erste Struktur hier, nicht die einzige.
 | `plugins/` | RenJS-Plugins: Inventar, Kampf, AdminPanel, HUD … |
 | `api/to_do_log.php` | Serverseitige Gegenstelle des Pollers |
 
-Die Ladereihenfolge steht im Elternprojekt in
-`template/sub_scripts/libs/renjs.xml`.
+Die Ladereihenfolge steht in `sub_scripts/faehub.xml` — hier, nicht im
+Elternprojekt. Das Elternprojekt holt sie mit einer Zeile:
+
+```xml
+<sub src="%ROOT_DIR%/faehub/sub_scripts/faehub.xml" />
+```
+
+Kommt eine Datei dazu, genügt eine Zeile im Manifest; alle Installationen
+bekommen sie mit. Die Pfade darin sind Browserpfade und setzen voraus, dass
+faehub unter `./faehub/` hängt — so legt es `.gitmodules` im Elternprojekt fest.
 
 ## Konfiguration
 
