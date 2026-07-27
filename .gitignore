@@ -1,0 +1,12 @@
+# Editor-Sicherungen
+*~
+*.bak
+*.sav
+*.old
+.*.marks
+
+# Zugangsdaten bleiben beim Elternprojekt (config/config.ini dort ist ignoriert)
+config.ini
+config.local.*
+
+node_modules/
